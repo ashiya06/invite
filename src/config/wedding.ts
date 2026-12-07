@@ -16,7 +16,7 @@ export const wedding = {
   groom: { fullName: "Syed Shoaib Roshan", firstName: "Roshan" },
   /** Wedding day and start time in the event's own timezone (Asia/Kolkata). */
   date: "2026-12-26",
-  time: "18:00",
+  time: "17:00",
   utcOffset: "+05:30",
   /** Date printed in the newspaper's top strip. */
   editionDate: "2026-12-06",
@@ -66,6 +66,8 @@ const en = {
   invitePlease: "Together with our families, we joyfully invite you to celebrate the wedding of",
   with: "&",
   viewLocation: "View location",
+  timeAm: "{time} a.m. onwards",
+  timePm: "{time} p.m. onwards",
   invitationToFollow: "Dinner & celebrations to follow",
   countingTheDays: "Counting the days",
   days: "Days",
@@ -122,6 +124,8 @@ const hi: Strings = {
   invitePlease: "सपरिवार विवाह समारोह में पधारने का स्नेहभरा निमंत्रण",
   with: "&",
   viewLocation: "स्थान देखें",
+  timeAm: "सुबह {time} बजे से",
+  timePm: "शाम {time} बजे से",
   invitationToFollow: "भोज एवं जश्न समारोह",
   countingTheDays: "दिन गिन रहे हैं",
   days: "दिन",

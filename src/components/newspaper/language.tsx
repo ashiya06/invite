@@ -102,6 +102,16 @@ export function formatEventDate(event: { date: string; endDate?: string }, s: St
   return `${formatDate(event.date, s, "short")} – ${formatDate(event.endDate, s, "short")}`;
 }
 
+/** Formats an HH:MM 24-hour time as a localized "onwards" string without viewer locale. */
+export function formatTimeOnwards(hhmm: string, s: Strings): string {
+  const [hStr, mStr] = hhmm.split(":");
+  const hour24 = Number(hStr ?? 0);
+  const minutes = mStr ?? "00";
+  const hour12 = hour24 % 12 || 12;
+  const template = hour24 >= 12 ? s.timePm : s.timeAm;
+  return fill(template, { time: `${hour12}:${minutes}` });
+}
+
 const DEVANAGARI = /[\u0900-\u097F]/;
 
 /**

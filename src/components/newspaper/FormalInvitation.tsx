@@ -2,7 +2,7 @@ import { MapPin } from "lucide-react";
 
 import { wedding } from "@/config/wedding";
 
-import { fitSize, formatDate, useLanguage } from "./language";
+import { fitSize, formatDate, formatTimeOnwards, useLanguage } from "./language";
 import { Monogram } from "./Monogram";
 
 const NAME_ROOM = 62;
@@ -33,18 +33,18 @@ export function FormalInvitation() {
         />
       </svg>
 
-      <div className="absolute inset-0 flex flex-col items-center justify-center px-[8cqw] pb-[5.5cqw] pt-[11cqw] text-center font-invite text-ink">
-        <Monogram className="h-[15cqw] w-[15cqw] shrink-0" />
-        <p className="mt-[4cqw] max-w-[64cqw] text-[length:clamp(10.5px,3.2cqw,16px)] italic leading-tight text-ink-soft">
+      <div className="absolute inset-0 flex flex-col items-center justify-center px-[8cqw] pb-[5cqw] pt-[10cqw] text-center font-invite text-ink">
+        <Monogram className="h-[14.5cqw] w-[14.5cqw] shrink-0" />
+        <p className="mt-[3.5cqw] max-w-[64cqw] text-[length:clamp(10.5px,3.2cqw,16px)] italic leading-tight text-ink-soft">
           {s.invitePlease}
         </p>
         <p
-          className="mt-[4cqw] whitespace-nowrap font-medium leading-none"
+          className="mt-[3.5cqw] whitespace-nowrap font-medium leading-none"
           style={{ fontSize: `${nameSize}cqw` }}
         >
           {wedding.bride.fullName}
         </p>
-        <p className="my-[1.8cqw] text-[length:clamp(11px,3.5cqw,17.5px)] italic text-ink-soft">
+        <p className="my-[1.6cqw] text-[length:clamp(11px,3.5cqw,17.5px)] italic text-ink-soft">
           {s.with}
         </p>
         <p
@@ -53,26 +53,29 @@ export function FormalInvitation() {
         >
           {wedding.groom.fullName}
         </p>
-        <div className="mt-[4cqw] h-px w-[14cqw] shrink-0 bg-ink/60" />
+        <div className="mt-[3.5cqw] h-px w-[14cqw] shrink-0 bg-ink/60" />
         <p
-          className="mt-[3.5cqw] whitespace-nowrap leading-tight"
+          className="mt-[3cqw] whitespace-nowrap leading-tight"
           style={{ fontSize: `${dateSize}cqw` }}
         >
           {fullDate}
         </p>
-        <p className="mt-[2.4cqw] max-w-[62cqw] font-serif text-[length:clamp(10px,2.8cqw,14px)] leading-snug text-ink-soft">
+        <p className="mt-[1cqw] font-serif text-[length:clamp(10px,2.9cqw,14.5px)] italic leading-tight text-ink-soft">
+          {formatTimeOnwards(wedding.time, s)}
+        </p>
+        <p className="mt-[2.2cqw] max-w-[62cqw] font-serif text-[length:clamp(10px,2.7cqw,13.5px)] leading-snug text-ink-soft">
           {wedding.venue.name[lang]}
         </p>
         <a
           href={wedding.venue.mapUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-[2.4cqw] inline-flex items-center gap-[1cqw] border-b border-burgundy/60 pb-[0.3cqw] font-serif text-[length:clamp(9px,2.4cqw,12px)] font-semibold uppercase tracking-[0.2em] text-burgundy transition-colors hover:border-burgundy hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
+          className="mt-[2cqw] inline-flex items-center gap-[1cqw] border-b border-burgundy/60 pb-[0.3cqw] font-serif text-[length:clamp(9px,2.4cqw,12px)] font-semibold uppercase tracking-[0.2em] text-burgundy transition-colors hover:border-burgundy hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
         >
           <MapPin className="h-[2.6cqw] w-[2.6cqw] shrink-0" aria-hidden />
           <span>{s.viewLocation}</span>
         </a>
-        <p className="mt-[4cqw] text-[length:clamp(8px,2.1cqw,10.5px)] font-semibold uppercase tracking-[0.28em] text-ink-soft [margin-right:-0.28em]">
+        <p className="mt-[3.2cqw] text-[length:clamp(8px,2.1cqw,10.5px)] font-semibold uppercase tracking-[0.28em] text-ink-soft [margin-right:-0.28em]">
           {s.invitationToFollow}
         </p>
       </div>
