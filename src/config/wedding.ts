@@ -31,8 +31,8 @@ export const wedding = {
       "https://www.google.com/maps/search/?api=1&query=Crown+Pavilions+-2%2C+Gate+No+5%2C+Palace+Grounds%2C+Bengaluru",
   },
   events: [
-    { id: "haldi", date: "2026-12-21", name: { en: "Haldi", hi: "हल्दी" } },
-    { id: "mehndi", date: "2026-12-22", endDate: "2026-12-23", name: { en: "Mehndi", hi: "मेहंदी" } },
+    { id: "haldi", date: "2026-12-22", name: { en: "Haldi", hi: "हल्दी" } },
+    { id: "mehndi", date: "2026-12-23", name: { en: "Mehndi", hi: "मेहंदी" } },
     {
       id: "wedding",
       date: "2026-12-26",
