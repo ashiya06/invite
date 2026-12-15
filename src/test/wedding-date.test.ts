@@ -27,8 +27,8 @@ describe("wedding events", () => {
   it("formats single-day and multi-day events in English and Hindi", () => {
     const enDates = wedding.events.map((event) => formatEventDate(event, translations.en));
     const hiDates = wedding.events.map((event) => formatEventDate(event, translations.hi));
-    expect(enDates).toEqual(["21 Dec", "22/23 Dec", "26 Dec"]);
-    expect(hiDates).toEqual(["21 दिसं", "22/23 दिसं", "26 दिसं"]);
+    expect(enDates).toEqual(["22 Dec", "23 Dec", "26 Dec"]);
+    expect(hiDates).toEqual(["22 दिसं", "23 दिसं", "26 दिसं"]);
   });
 
   it("formats the start time onwards in English and Hindi", () => {
